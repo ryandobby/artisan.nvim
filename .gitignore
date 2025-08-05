@@ -1,0 +1,6 @@
+# Undo history
+undodir/
+
+# Swap files
+*.swp
+*.swo
